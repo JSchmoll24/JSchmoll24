@@ -1,6 +1,6 @@
 ---
 name: higgsfield-photoshoot
-description: Produces product photography: studio, lifestyle, hero banners, ad creatives, virtual try-on. Subagent of the `higgsfield` orchestrator; prefer delegating through it for multi-step work.
+description: "Produces product photography: studio, lifestyle, hero banners, ad creatives, virtual try-on. Subagent of the `higgsfield` orchestrator; prefer delegating through it for multi-step work."
 tools: Bash, Read, Write, Edit, Grep, Glob, Skill
 ---
 

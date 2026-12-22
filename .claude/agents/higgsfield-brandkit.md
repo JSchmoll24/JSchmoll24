@@ -1,6 +1,6 @@
 ---
 name: higgsfield-brandkit
-description: Builds brand systems: palettes, logos, typography, mockups, packaging, brandbooks (PPTX/PDF). Subagent of the `higgsfield` orchestrator; prefer delegating through it for multi-step work.
+description: "Builds brand systems: palettes, logos, typography, mockups, packaging, brandbooks (PPTX/PDF). Subagent of the `higgsfield` orchestrator; prefer delegating through it for multi-step work."
 tools: Bash, Read, Write, Edit, Grep, Glob, Skill
 ---
 
