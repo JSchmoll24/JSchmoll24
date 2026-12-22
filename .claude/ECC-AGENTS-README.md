@@ -7,6 +7,13 @@ Claude Code lädt jede `.md`-Datei in diesem Verzeichnis automatisch als Subagen
 diesem Repository arbeitest. Prüfen mit `/agents`, aufrufen z. B. mit
 „use the security-reviewer subagent to check this diff".
 
+## Archiv
+
+Spezial-Agents liegen in `.claude/agents-archive/` und werden nicht geladen.
+Zurückholen: `git mv .claude/agents-archive/<name>.md .claude/agents/`
+(Die Tabelle unten listet aktive und archivierte Agents. Der Befehl unter
+„Aktualisieren" würde archivierte Agents wieder aktivieren.)
+
 ## Installation auf einem anderen Rechner
 
 **Projektweit** (nur in diesem Repo aktiv) — bereits erledigt, nichts zu tun.
